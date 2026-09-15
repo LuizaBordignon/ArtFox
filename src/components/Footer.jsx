@@ -10,8 +10,7 @@ export default function Footer() {
         {/* Coluna 1: Logo e Sobre */}
         <div>
           <Link to="/" className="flex items-center gap-2 mb-6">
-            <span className="text-2xl font-bold bg-white text-black px-2 py-1 rounded">FOX</span>
-            <span className="text-2xl font-bold text-white">Art<span className="text-orange-500">Fox</span></span>
+            <img src="/logo.jpg" alt="ArtFox" className="h-10 w-auto rounded" />
           </Link>
           <p className="text-sm text-zinc-400 leading-relaxed">
             Soluções completas em comunicação visual, impressão offset e digital com qualidade e agilidade.
@@ -36,7 +35,7 @@ export default function Footer() {
           <ul className="flex flex-col gap-4 text-sm text-zinc-400">
             <li className="flex items-center gap-3">
               <Phone size={18} className="text-orange-500" />
-              <span>(00) 0000-0000</span>
+              <span>(48) 9954-1409</span>
             </li>
             <li className="flex items-center gap-3">
               <Mail size={18} className="text-orange-500" />
@@ -44,7 +43,7 @@ export default function Footer() {
             </li>
             <li className="flex items-start gap-3">
               <MapPin size={18} className="text-orange-500 flex-shrink-0 mt-1" />
-              <span>Rua Exemplo, 123 - Centro<br />Cidade - UF</span>
+              <span>Rua Prefeito Américo Cadorin, 113<br />Urussanga - SC</span>
             </li>
           </ul>
         </div>

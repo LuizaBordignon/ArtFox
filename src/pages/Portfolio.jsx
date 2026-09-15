@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { Image as ImageIcon } from 'lucide-react';
 
 export default function Portfolio() {
   // 1. O "Estado" que guarda qual filtro está selecionado (começa com 'Todos')
@@ -10,12 +9,12 @@ export default function Portfolio() {
 
   // 3. Nossa lista (banco de dados falso) de trabalhos realizados
   const trabalhos = [
-    { id: 1, categoria: 'Comunicação Visual', titulo: 'Fachada Comercial' },
-    { id: 2, categoria: 'Impressão Offset', titulo: 'Material Corporativo' },
-    { id: 3, categoria: 'Impressão Digital', titulo: 'Banner Promocional' },
-    { id: 4, categoria: 'Pequenos Formatos', titulo: 'Cartão de Visita Premium' },
-    { id: 5, categoria: 'Impressão Digital', titulo: 'Adesivo de Vitrine' },
-    { id: 6, categoria: 'Comunicação Visual', titulo: 'Letreiro Iluminado' },
+    { id: 1, categoria: 'Comunicação Visual', titulo: 'Fachada Comercial', imagem: '/FachadaComercial.jpg' },
+    { id: 2, categoria: 'Impressão Offset', titulo: 'Material Corporativo', imagem: '/MaterialCorporativo.png' },
+    { id: 3, categoria: 'Impressão Digital', titulo: 'Banner Promocional', imagem: '/Banner.jpg' },
+    { id: 4, categoria: 'Pequenos Formatos', titulo: 'Cartão de Visita Premium', imagem: '/Cartão de visita.jpg' },
+    { id: 5, categoria: 'Impressão Digital', titulo: 'Adesivo de Vitrine', imagem: '/Adesivos.jpg' },
+    { id: 6, categoria: 'Comunicação Visual', titulo: 'Letreiro Iluminado', imagem: '/LetreiroIluminado.jpg' },
   ];
 
   // 4. A lógica que filtra a lista: Se for 'Todos', mostra tudo. Se não, filtra pela categoria.
@@ -70,9 +69,12 @@ export default function Portfolio() {
                 key={trabalho.id} 
                 className="group relative bg-gray-50 rounded-xl overflow-hidden aspect-[4/3] flex flex-col items-center justify-center cursor-pointer border border-gray-100"
               >
-                {/* Ícone de placeholder */}
-                <ImageIcon size={64} className="text-gray-300" strokeWidth={1} />
-                
+                <img
+                  src={trabalho.imagem}
+                  alt={trabalho.titulo}
+                  className="absolute inset-0 w-full h-full object-cover"
+                />
+
                 {/* O overlay escuro que aparece no hover (opacity-0 por padrão, opacity-100 no hover do group) */}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 text-left">
                   <span className="text-orange-500 text-xs font-bold tracking-wider uppercase mb-1 block">

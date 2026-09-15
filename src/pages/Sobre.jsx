@@ -41,12 +41,13 @@ export default function Sobre() {
             </div>
           </div>
 
-          {/* Imagem Placeholder */}
-          <div className="bg-zinc-100 rounded-2xl aspect-[4/3] flex flex-col items-center justify-center text-gray-500 shadow-inner">
-            <div className="bg-orange-100 text-orange-500 w-20 h-20 rounded-full flex items-center justify-center font-bold text-2xl mb-4">
-              AF
-            </div>
-            <span className="font-medium text-gray-500">Imagem Institucional</span>
+          {/* Imagem Institucional */}
+          <div className="rounded-2xl aspect-4/3 overflow-hidden shadow-inner">
+            <img
+              src="/fachada.png"
+              alt="Fachada ArtFox"
+              className="w-full h-full object-cover"
+            />
           </div>
           
         </div>

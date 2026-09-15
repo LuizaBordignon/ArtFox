@@ -7,10 +7,10 @@ export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   // Estilo dos links (adicionamos 'block py-2' para eles ficarem bonitos no celular também)
-  const navLinkClass = ({ isActive }) => 
-    isActive 
-      ? "text-orange-500 font-semibold transition-colors block py-2 md:py-0" 
-      : "hover:text-orange-500 transition-colors block py-2 md:py-0 text-zinc-300 md:text-white";
+  const navLinkClass = ({ isActive }) =>
+    isActive
+      ? "text-orange-500 font-semibold transition-colors block py-2 md:py-0"
+      : "hover:text-orange-500 transition-colors block py-2 md:py-0 text-zinc-700";
 
   // Função para rolar para o topo E fechar o menu do celular ao clicar
   const handleClick = () => {
@@ -19,14 +19,14 @@ export default function Header() {
   };
 
   return (
-    <header className="sticky top-0 z-50 bg-black text-white border-b border-gray-800">
+    <header className="sticky top-0 z-50 bg-[#f0ece1] text-zinc-900 border-b border-zinc-300">
       {/* Barra principal fixa */}
-      <div className="py-4 px-8 flex justify-between items-center max-w-7xl mx-auto w-full">
+      <div className="py-4 px-8 flex justify-between items-center w-full">
         
         {/* Logo */}
         <Link to="/" className="flex items-center" onClick={handleClick}>
           <img 
-            src="/logo.png" 
+            src="/logo2.jpg"
             alt="Logo ArtFox" 
             className="h-10 w-auto object-contain" 
           />
@@ -40,18 +40,18 @@ export default function Header() {
           <NavLink to="/portfolio" className={navLinkClass} onClick={handleClick}>Portfólio</NavLink>
           <NavLink to="/contato" className={navLinkClass} onClick={handleClick}>Contato</NavLink>
           
-          <Link 
-            to="/contato" 
-            onClick={handleClick} 
-            className="bg-orange-500 hover:bg-orange-600 text-white px-6 py-2 rounded font-semibold transition-colors ml-4"
+          <Link
+            to="/contato"
+            onClick={handleClick}
+            className="bg-black hover:bg-zinc-800 text-white px-6 py-2 rounded font-semibold transition-colors ml-4"
           >
             Solicitar Orçamento
           </Link>
         </nav>
 
         {/* Botão do Menu Hambúrguer (MOBILE) - Aparece no celular e some no desktop (md:hidden) */}
-        <button 
-          className="md:hidden text-white p-2 focus:outline-none"
+        <button
+          className="md:hidden text-zinc-900 p-2 focus:outline-none"
           onClick={() => setIsMenuOpen(!isMenuOpen)}
         >
           {/* Se estiver aberto mostra o X, se estiver fechado mostra os 3 traços */}
@@ -61,7 +61,7 @@ export default function Header() {
 
       {/* Dropdown do Menu (MOBILE) - Só aparece se isMenuOpen for true */}
       {isMenuOpen && (
-        <div className="md:hidden bg-zinc-900 border-t border-zinc-800 px-8 py-6 flex flex-col gap-4 absolute w-full shadow-2xl">
+        <div className="md:hidden bg-[#f0ece1] border-t border-zinc-300 px-8 py-6 flex flex-col gap-4 absolute w-full shadow-2xl">
           <NavLink to="/" className={navLinkClass} onClick={handleClick}>Início</NavLink>
           <NavLink to="/sobre" className={navLinkClass} onClick={handleClick}>Sobre</NavLink>
           <NavLink to="/servicos" className={navLinkClass} onClick={handleClick}>Serviços</NavLink>

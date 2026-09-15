@@ -92,9 +92,11 @@ export default function Home() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
           {/* O portfólio já tem o hover da imagem escurecendo, então deixamos como está */}
           <div className="group relative bg-zinc-800 rounded-xl overflow-hidden aspect-[4/5] flex flex-col justify-end text-left hover:shadow-xl transition-shadow cursor-pointer">
-            <div className="absolute inset-0 flex items-center justify-center text-zinc-600 group-hover:scale-110 transition-transform duration-500">
-               <ImageIcon size={64} strokeWidth={1} />
-            </div>
+            <img
+              src="/FachadaComercial.jpg"
+              alt="Fachada Comercial"
+              className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
             <div className="relative z-10 p-6">
               <span className="text-orange-500 text-xs font-bold tracking-wider uppercase mb-1 block">Comunicação Visual</span>
@@ -102,9 +104,11 @@ export default function Home() {
             </div>
           </div>
           <div className="group relative bg-zinc-800 rounded-xl overflow-hidden aspect-[4/5] flex flex-col justify-end text-left hover:shadow-xl transition-shadow cursor-pointer">
-            <div className="absolute inset-0 flex items-center justify-center text-zinc-600 group-hover:scale-110 transition-transform duration-500">
-               <ImageIcon size={64} strokeWidth={1} />
-            </div>
+            <img
+              src="/MaterialCorporativo.png"
+              alt="Material Corporativo"
+              className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
             <div className="relative z-10 p-6">
               <span className="text-orange-500 text-xs font-bold tracking-wider uppercase mb-1 block">Impressão Offset</span>
@@ -112,9 +116,11 @@ export default function Home() {
             </div>
           </div>
           <div className="group relative bg-zinc-800 rounded-xl overflow-hidden aspect-[4/5] flex flex-col justify-end text-left hover:shadow-xl transition-shadow cursor-pointer">
-            <div className="absolute inset-0 flex items-center justify-center text-zinc-600 group-hover:scale-110 transition-transform duration-500">
-               <ImageIcon size={64} strokeWidth={1} />
-            </div>
+            <img
+              src="/Banner.jpg"
+              alt="Banner Promocional"
+              className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
             <div className="relative z-10 p-6">
               <span className="text-orange-500 text-xs font-bold tracking-wider uppercase mb-1 block">Impressão Digital</span>
@@ -122,9 +128,11 @@ export default function Home() {
             </div>
           </div>
           <div className="group relative bg-zinc-800 rounded-xl overflow-hidden aspect-[4/5] flex flex-col justify-end text-left hover:shadow-xl transition-shadow cursor-pointer">
-            <div className="absolute inset-0 flex items-center justify-center text-zinc-600 group-hover:scale-110 transition-transform duration-500">
-               <ImageIcon size={64} strokeWidth={1} />
-            </div>
+            <img
+              src="/Cartão de visita.jpg"
+              alt="Cartão de Visita Premium"
+              className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+            />
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
             <div className="relative z-10 p-6">
               <span className="text-orange-500 text-xs font-bold tracking-wider uppercase mb-1 block">Pequenos Formatos</span>

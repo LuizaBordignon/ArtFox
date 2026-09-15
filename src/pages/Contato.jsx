@@ -19,17 +19,22 @@ export default function Contato() {
                 <Phone size={24} strokeWidth={1.5} />
               </div>
               <h3 className="text-lg font-bold text-gray-900 mb-1 group-hover:text-orange-500 transition-colors duration-300">Telefone</h3>
-              <p className="text-gray-500">(00) 0000-0000</p>
+              <p className="text-gray-500">(48) 9954-1409</p>
             </div>
 
             {/* Card WhatsApp */}
-            <div className="group bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col items-start hover:shadow-lg hover:border-orange-300 transition-all duration-300 cursor-pointer hover:-translate-y-1">
+            <a
+              href="https://wa.me/554899541409"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col items-start hover:shadow-lg hover:border-orange-300 transition-all duration-300 cursor-pointer hover:-translate-y-1"
+            >
               <div className="bg-orange-50 text-orange-500 group-hover:bg-orange-500 group-hover:text-white w-12 h-12 rounded-xl flex items-center justify-center mb-4 transition-colors duration-300">
                 <MessageSquare size={24} strokeWidth={1.5} />
               </div>
               <h3 className="text-lg font-bold text-gray-900 mb-1 group-hover:text-orange-500 transition-colors duration-300">WhatsApp</h3>
-              <p className="text-orange-500 font-medium">(00) 0000-0000</p>
-            </div>
+              <p className="text-orange-500 font-medium">(48) 9954-1409</p>
+            </a>
 
             {/* Card E-mail */}
             <div className="group bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col items-start hover:shadow-lg hover:border-orange-300 transition-all duration-300 cursor-pointer hover:-translate-y-1">
